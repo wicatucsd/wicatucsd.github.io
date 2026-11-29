@@ -80,16 +80,16 @@ export default function MemberPopUp({ member }: MemberPopUpProps) {
               </button>
             </div>
             <div className="flex flex-col-reverse items-center md:flex-row md:items-start gap-sm">
-              <div>
+              <div className="w-full max-w-[350px] md:w-2/5 shrink-0">
                 <Image
                   src={member.image}
                   alt="Member Photo"
                   width={350}
                   height={350}
-                  className="aspect-square object-cover flex-none"
+                  className="w-full aspect-square object-cover"
                 />
               </div>
-              <div className="flex flex-col gap-sm">
+              <div className="flex flex-col gap-sm flex-1 min-w-0">
                 <div>
                   <h2 className="text-primary-dark">{member.name}</h2>
                   <h3 className="text-primary-medium">{member.position}</h3>
